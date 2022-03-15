@@ -1,6 +1,9 @@
 # UPCOMING FEATURES
 * Inventory? 👜 
 * See eachothers damage
+* Monsters server side
+* Train shielding
+* What do my stats do? Att, def etc.
 
 # KNOWN BUGS
 * Chat activates while moving, causes infinite movement
