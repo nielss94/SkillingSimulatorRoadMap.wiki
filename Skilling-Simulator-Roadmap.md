@@ -4,6 +4,7 @@
 * Monsters server side
 * Train shielding
 * What do my stats do? Att, def etc.
+* Pvp
 
 # KNOWN BUGS
 * Chat activates while moving, causes infinite movement
