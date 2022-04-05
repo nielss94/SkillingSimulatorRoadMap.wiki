@@ -10,7 +10,7 @@
 * Train shielding
 * What do my stats do? Att, def etc.
 * Pvp
-* 
+* Different formula for skills
 
 # KNOWN BUGS
 * 
