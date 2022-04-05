@@ -1,8 +1,16 @@
 # UPCOMING FEATURES
+* User accounts
+* Character select
+* Player takes damage (and dies)
+* Monsters attack
+* Monsters spawn
+* Monsters walk
+* Monsters follow target
 * Inventory? 👜 
 * Train shielding
 * What do my stats do? Att, def etc.
 * Pvp
+* 
 
 # KNOWN BUGS
 * 
